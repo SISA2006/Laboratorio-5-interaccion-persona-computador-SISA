@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+header {
+  background: #4CAF50;
+  color: white;
+  padding: 15px;
+}
+
+#content-for-gaze-tracking {
+  margin-top: 40px;
+}
+
+#register-btn {
+  padding: 10px 20px;
+  font-size: 18px;
+  background: orange;
+  border: none;
+  cursor: pointer;
+}
+
+.gaze-dot {
+  position: fixed;
+  width: 12px;
+  height: 12px;
+  background: red;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+}
